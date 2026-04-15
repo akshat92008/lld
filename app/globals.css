@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", sans-serif;
+  
+  --color-brand-bg: #0A0A0B;
+  --color-brand-sidebar: #121214;
+  --color-brand-card: #18181B;
+  
+  --color-accent-green: #D9F99D;
+  --color-accent-yellow: #FEF9C3;
+  --color-accent-purple: #EDE9FE;
+  --color-accent-grey: #F4F4F5;
+}
+
+:root {
+  background-color: var(--color-brand-bg);
+  color: #a1a1aa;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.glass-banner {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
